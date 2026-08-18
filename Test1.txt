@@ -1,0 +1,9 @@
+git init
+git config --global user.name "Francisco Valdes"
+git config --global user.email "frank.valdes@noirlab.edu"
+git config --global init.defaultBranch main
+git remote add origin https://github.com/fvaldes/Test.git
+git branch -M main
+git add .
+git commit -m "Initial commit"
+git push -u origin main
